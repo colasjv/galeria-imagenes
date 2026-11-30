@@ -2,7 +2,8 @@
 
 Galería de imágenes interactiva con filtrado por categorías y vista ampliada en ventana modal. Desarrollada con HTML, CSS y JavaScript nativo, sin librerías ni frameworks.
 
-**[Ver demo en vivo](ENLACE-A-GITHUB-PAGES)**
+**[Ver demo en vivo]**
+https://colasjv.github.io/galeria-imagenes/
 
 
 
@@ -40,7 +41,7 @@ galeria-elementos/
 
 1. Clona el repositorio:
    ```
-   git clone ENLACE-AL-REPOSITORIO
+    https://github.com/colasjv/galeria-imagenes.git
    ```
 2. Abre `index.html` en el navegador. No requiere instalación ni dependencias.
 
