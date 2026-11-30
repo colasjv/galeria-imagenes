@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galería de los elementos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Galería de los elementos</h1>
+        <p>Filtra las fotos por elemento y haz clic en cualquiera para verla en grande.</p>
+    </header>
+
+    <nav class="filtros">
+        <button class="btnTodas">Todas</button>
+        <button class="btnAgua">Agua</button>
+        <button class="btnFuego">Fuego</button>
+        <button class="btnTierra">Tierra</button>
+    </nav>
+
+    <main class="fotos">
+        <img src="img/fuego-1.jpg" alt="Hoguera en la noche" class="fuego">
+        <img src="img/fuego-2.jpg" alt="Llama sobre unas manos" class="fuego">
+        <img src="img/agua-1.jpg" alt="Mar abierto" class="agua">
+        <img src="img/agua-2.jpg" alt="Peces nadando en el mar" class="agua">
+        <img src="img/agua-3.jpg" alt="Playa" class="agua">
+        <img src="img/tierra-1.jpg" alt="Paisaje de tierra" class="tierra">
+    </main>
+
+    <div id="ventana" class="overlay oculto">
+        <div class="popup">
+            <button class="cerrar" aria-label="Cerrar">×</button>
+            <img src="" alt="" class="imagen-grande">
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
